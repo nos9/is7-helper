@@ -1,5 +1,3 @@
 version=1.3.2
 sha256=81cb9d2c8190ead56fcf95dd82325972ab0769b8231a80da60853717fcd9ff08
 file=is7-helper-1.3.2.gz
-exefile=is7-helper.exe
-exesha=913555625d6fc1f5bdc5e9d6f23efd8faa51d256152afc1f74444102eedf036e
