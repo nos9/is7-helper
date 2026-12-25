@@ -1,3 +1,3 @@
-version=1.2.0
-sha256=f99e77e53f3e2c39ff878fa60111d83d0fcebafa80b596c35f9ce4f5b6ed529a
-file=is7-helper-1.2.0.gz
+version=1.2.1
+sha256=2d819e6cb549af0f0756bf5a4c183766c7f6a1a57897493f8b967254e7acaa3e
+file=is7-helper-1.2.1.gz
