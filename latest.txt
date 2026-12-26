@@ -1,5 +1,5 @@
-version=1.3.4
-sha256=2533a47d83e59017f46a63e8c60a6eee69661d87ae80d07e5a1f47527fe32b82
-file=is7-helper-1.3.4.gz
+version=1.3.5
+sha256=011f4e1838b78228d460b621f3a0bce399736a87420d46357ec08ecf54989fba
+file=is7-helper-1.3.5.gz
 exefile=is7-helper.exe
 exesha=913555625d6fc1f5bdc5e9d6f23efd8faa51d256152afc1f74444102eedf036e
