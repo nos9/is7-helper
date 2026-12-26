@@ -159,7 +159,7 @@ $('f').onsubmit=async e=>{e.preventDefault();if(busy)return;const text=$('text')
  if(!text)return say('내용을 적어 주세요.');
  if(!window.IS7_API)return say('제보 접수를 준비 중이에요. 트위터 @chucat8031로 알려 주세요.');
  busy=true;$('send').disabled=true;say('보내는 중이에요…');
- try{const r=await(await fetch(IS7_API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'report',text,contact:$('contact').value,version:document.querySelector('.ver').textContent.replace('버전 ',''),agent:navigator.userAgent,images:pics.map(d=>d.split(',')[1])})})).json();
+ try{const r=await(await fetch(IS7_API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'report',text,contact:$('contact').value,version:document.querySelector('.ver').textContent.replace('버전 ',''),images:pics.map(d=>d.split(',')[1])})})).json();
   if(!r.ok)say(r.error);else{$('text').value='';pics=[];draw();say('보냈어요. 고맙습니다!')}
  }catch{say('보내지 못했어요. 인터넷을 확인하고 다시 눌러 주세요.')}
  busy=false;$('send').disabled=false};
