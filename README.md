@@ -28,6 +28,10 @@
 
 제작자 [감피](https://x.com/chucat8031)
 
+## 이용 범위
+
+누구나 무료로 사용할 수 있고, 이 페이지나 홈페이지 링크를 자유롭게 공유해도 됩니다. 코드를 수정하거나 파일을 다시 배포하려면 먼저 제작자에게 문의해 주세요. 이 내용은 도우미 코드에만 해당하며, 글꼴, 글자 인식기, 게임 이미지는 각자의 권리와 라이선스를 따릅니다.
+
 ## 사용한 것
 
-글꼴 Noto Sans CJK KR, Oxanium (SIL Open Font License 1.1), 글자 인식 Tesseract.js (Apache License 2.0). 게임 이미지와 이름의 권리는 Hypergryph와 Yostar에 있으며, 이 프로그램은 비공식 팬 제작물입니다.
+글꼴 Noto Sans CJK KR, Oxanium (SIL Open Font License 1.1), 글자 인식 Tesseract.js (Apache License 2.0). 지도 형태 자료는 [arkrog.com](https://arkrog.com)의 지도 기록을 참고했습니다. 게임 이미지와 이름의 권리는 Hypergryph와 Yostar에 있으며, 이 프로그램은 비공식 팬 제작물입니다.
