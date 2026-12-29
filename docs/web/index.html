@@ -1488,7 +1488,7 @@ function drawNav(x,A,s,Z,W,H){const nav=A.nav,pig=A.pig&&A.pig.now?A.pig:null,R=
   Z.push(()=>{const O=[];for(const c of nav.C){if(!c.name&&!c.bub)continue;const[a,b]=P(c),r=c.name?rad(c)*1.15:D*.2,q=cellScore(c,g,DATA),e=R&&R.exits.find(e=>e.c===c),T=tipImg({n:c.fr===2&&!c.done?'이상원 (긴급 작전)':bubName(c,q)||c.name,u:c.hid?'가려져 있지만 이 형태에서는 늘 이 자리':'',w:e?e.n!=null?`걸어서 ${e.n}칸`:'걸어서는 갈 수 없음':c.done?'이미 들른 곳':q?q.why:'',s:q&&!c.done?q.src:undefined},s);let ty=b+r+D*.2;if(ty+T.height>H-6)ty=b-r-T.height-f*2;O.push([a-r,b-r,2*r,2*r,Math.max(4,Math.min(W-T.width-4,a-T.width/2)),Math.max(4,ty),T])}return O})}
 const navKey=A=>A&&A.nav?[A.nav.id,A.nav.D|0,A.nav.C[0].px,A.nav.C[0].py,A.nav.me?A.nav.me.i:-1,A.ap,A.route?A.route.path.map(p=>p.to.i+(p.item||'')).join():'',A.chase?A.chase.t:'',A.ut?A.ut.k:0,A.pig?(A.pig.now?'n':'')+A.pig.T.join('.'):0,A.fr?A.fr.k+'/'+A.fr.p+A.fr.title:'',A.nav.C.map(c=>(c.name?c.name[0]+(c.done?1:''):'')+(c.bub?c.bub[1]:'')+(c.fr||'')+(mustOf(c)?'!':'')).join('')]:0;
 /* 화면 */
-const VER='1.6.6';
+const VER='1.6.7';
 /* 안드로이드 앱 안에서 열렸으면 앱이 IS7A를 넣어 준다. 폰은 화면이 작아서 게임 위 글자를 키운다 */
 const AND=window.IS7A||null,OVK=AND?1.35:1;
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1916,6 +1916,9 @@ const CHANGES={
  "1.6.6": [
   "윈도우 디펜더 오탐지 긴급 공지 추가",
   "예전 공지 삭제"
+ ],
+ "1.6.7": [
+  "긴급 공지 변경: 다운로드 파일이 .cmd로 바뀌어 새로 받아 달라는 안내"
  ]
 }
 ,chgHTML=was=>{const N=v=>[0,1,2,3].reduce((a,i)=>a*1000+ +(v.split('.')[i]||0),0),verGt=(a,b)=>N(a)>N(b),L=Object.keys(CHANGES).filter(v=>was?verGt(v,was)&&!verGt(v,VER):v===VER).sort((a,b)=>verGt(a,b)?-1:1).slice(0,3);return L.length?`<span class="chg"><em>수정사항</em>${L.map(v=>`${L.length>1?`<small>${esc(v)}</small>`:''}<ul>${CHANGES[v].map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`).join('')}</span>`:''};
