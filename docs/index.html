@@ -120,6 +120,8 @@ button.em:hover{background:var(--ac)}
 .web{display:flex;flex-direction:column;gap:2px;margin-top:34px;padding:18px 20px;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
 .web b{font-size:24px;line-height:1.35}.web span{font-weight:400;font-size:15px}
 .nt:not(:empty)+.web{margin-top:22px}.go{margin-top:24px;padding-top:30px}
+.urg{margin-top:24px;padding:16px 20px 18px;background:#4a0a14;border:2px solid #ff4d5e;color:#fff}.urg h2{margin:0 0 8px;font-size:21px;color:#ff8d98}.urg p{margin:0 0 10px;line-height:1.6}.urg p:last-child{margin:0}.urg strong{display:block;padding:9px 12px;background:#1d0408;border-left:4px solid #ff4d5e}.urg a{color:#fff;font-weight:700}
+#nd .urg{margin-top:0}.urg+.nt:not(:empty){margin-top:14px!important}.urg+.nt+.web{margin-top:18px}
 .warn{margin:0 0 14px!important;padding:12px 14px;background:#2c2008;border-left:4px solid #ffc862;color:#ffeccb}
 .cmp{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:15px}.cmp th,.cmp td{text-align:left;vertical-align:top;padding:8px 10px;border-top:1px solid #ffffff14}.cmp thead th{border:0;color:var(--ac)}.cmp tbody th{font-weight:400;color:var(--mu);white-space:nowrap}
 </style>
@@ -130,6 +132,7 @@ button.em:hover{background:var(--ac)}
 <div class="tt"><h1>흑류수해 록라 도우미</h1><span class="egg"><button type="button" class="em" aria-label="아이콘"><i><img src="icon-256.png" alt="" width="256" height="256"></i></button><span class="say" role="status"></span></span>
 <p class="sub">명일방주 통합 전략 흑류수해(IS#7)를 도와주는 윈도우용 프로그램입니다.</p>
 </div>
+<section class="urg"><h2>긴급 공지</h2><p>현재 윈도우 디펜더가 오탐지로 인해<br>도우미 파일을 격리시켜 버리는 현상이 발생하고 있습니다.</p><p><strong>Windows 보안 &gt; 보호 기록 &gt; 위협 차단됨 &gt; 도우미 파일 확인 &gt; 허용</strong></p><p>해주시면 원래대로 돌아옵니다.</p><p>Windows측에 이의신청을 보내놨으니<br>불안하신 분들은 홈페이지 <a href="web/">웹판</a>을 잠시 이용해주세요.</p></section>
 <div class="nt" id="pins" aria-label="공지"></div>
 <a class="b p web" href="web/"><b>바로 시작하기</b><span>설치 없이 PC 크롬이나 엣지에서 열려요</span></a>
 <div class="go"><button data-o="nd">공지사항</button><button data-o="how">설치방법</button><button data-o="use">사용방법</button><button data-o="care">주의사항</button><button data-o="bug">버그 제보</button><button data-o="get">다운로드</button></div>
@@ -144,6 +147,7 @@ button.em:hover{background:var(--ac)}
 <div class="nb"><button class="p" type="button" data-x>확인했어요</button></div></dialog>
 <dialog id="nd" aria-labelledby="t6">
 <h2 id="t6">공지사항</h2>
+<section class="urg"><h2>긴급 공지</h2><p>현재 윈도우 디펜더가 오탐지로 인해<br>도우미 파일을 격리시켜 버리는 현상이 발생하고 있습니다.</p><p><strong>Windows 보안 &gt; 보호 기록 &gt; 위협 차단됨 &gt; 도우미 파일 확인 &gt; 허용</strong></p><p>해주시면 원래대로 돌아옵니다.</p><p>Windows측에 이의신청을 보내놨으니<br>불안하신 분들은 홈페이지 <a href="web/">웹판</a>을 잠시 이용해주세요.</p></section>
 <div class="nt" id="alln"></div>
 <div class="nb"><button class="p" data-x>확인했어요</button></div>
 </dialog>
@@ -199,7 +203,7 @@ button.em:hover{background:var(--ac)}
 
 <dialog id="get" aria-labelledby="t3">
 <h2 id="t3">윈도우용 .exe 다운로드</h2>
-<p class="warn">윈도우 디펜더 같은 백신이 이 파일을 바이러스로 표시하고 지울 수 있습니다. 마이크로소프트에 오진 신고를 해 두고 결과를 기다리는 중입니다. 지워지면 백신을 끄거나 '허용'하지 말고 <a href="web/">웹판</a>을 써 주세요.</p>
+<p class="warn">윈도우 디펜더 같은 백신이 이 파일을 바이러스로 표시하고 지울 수 있습니다. 마이크로소프트에 오진 신고를 해 두고 결과를 기다리는 중입니다. 지워지면 첫 화면의 긴급 공지를 봐 주세요. 허용은 이 홈페이지에서 받은 파일일 때만 하고, 불안하면 <a href="web/">웹판</a>을 써 주세요.</p>
 <table class="cmp"><thead><tr><td></td><th>웹판</th><th>.exe</th></tr></thead><tbody><tr><th>설치</th><td>없음</td><td>파일을 받아서 실행</td></tr><tr><th>추천 표시</th><td>게임 옆의 작은 창</td><td>게임 화면 위에 바로</td></tr><tr><th>시작할 때</th><td>게임 창을 한 번 골라요</td><td>자동으로 찾아요</td></tr></tbody></table>
 <p>사용방법과 주의사항을 꼭 읽고 다운해주세요.</p>
 <p><small>is7-helper.zip, 약 6MB</small></p>
@@ -266,7 +270,9 @@ try{const c=JSON.parse(localStorage.getItem('is7notices'));if(Array.isArray(c))l
 const el=(t,text,cls)=>{const e=document.createElement(t);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
 const item=n=>{const d=el('details'),s=el('summary'),p=el('p');s.append(el('span','공지','tg'),el('b',n.title),el('time',n.date));
  String(n.body).split('**').forEach((t,i)=>p.append(i%2?el('strong',t):t));d.append(s,p);return d};
-const draw=()=>{document.getElementById('pins').replaceChildren(...list.filter(n=>n.pinned).slice(0,3).map(item));
+/* 긴급 공지를 띄우면서 예전 공지는 내렸다. 관리자 페이지에서 새로 쓰는 공지는 그대로 보인다 */
+const OLD=['12.26','12.27','12.28'];
+const draw=()=>{list=list.filter(n=>!OLD.includes(n.date));document.getElementById('pins').replaceChildren(...list.filter(n=>n.pinned).slice(0,3).map(item));
  document.getElementById('alln').replaceChildren(...list.map(item))};
 draw();
 if(window.IS7_API)fetch(IS7_API).then(r=>r.json()).then(r=>{if(!r.ok)return;list=r.notices;draw();try{localStorage.setItem('is7notices',JSON.stringify(list))}catch{}}).catch(()=>{});
